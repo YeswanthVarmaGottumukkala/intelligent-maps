@@ -1,0 +1,59 @@
+/* App Layout */
+.app {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--color-bg-primary);
+}
+
+.app-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.main-content {
+  flex: 1;
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* No API Key Warning */
+.no-api-key {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: var(--gradient-dark);
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+
+.no-api-key-icon {
+  width: 80px;
+  height: 80px;
+  color: var(--color-warning);
+  margin-bottom: var(--spacing-lg);
+  opacity: 0.8;
+}
+
+.no-api-key h3 {
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.no-api-key p {
+  color: var(--color-text-secondary);
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+.no-api-key code {
+  background: var(--color-bg-tertiary);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+}
